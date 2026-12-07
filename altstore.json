@@ -1,0 +1,35 @@
+{
+  "name": "Cash",
+  "website": "https://github.com/beautifulmount/Cash-AltStore",
+  "apps": [
+    {
+      "name": "Cash",
+      "bundleIdentifier": "it.matteo.risparmio",
+      "developerName": "beautifulmount",
+      "localizedDescription": "Gestisci entrate, uscite e risparmi su iPhone. Consulta il riepilogo dai widget e sincronizza i movimenti con Cash sul Mac tramite la rete locale.",
+      "iconURL": "https://raw.githubusercontent.com/beautifulmount/Cash-AltStore/main/icon.png",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "98",
+          "date": "2026-12-07",
+          "localizedDescription": "Il disegno dell’icona segue il tema di Cash. La Home di iPhone gestisce il passaggio tra le varianti chiara e scura.",
+          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/v0.1.0/Cash-0.1.0.ipa",
+          "size": 41607747,
+          "sha256": "2a9a29715a7dd8e0524fc32d32e98b8e2294b6a4f63112a754ac92f523cd4c1f",
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Usa Face ID per mostrare i saldi e il riepilogo protetti di Cash.",
+          "NSLocalNetworkUsageDescription": "Cash si collega al tuo Mac abbinato per sincronizzare i movimenti sulla stessa rete locale."
+        }
+      }
+    }
+  ],
+  "news": []
+}
