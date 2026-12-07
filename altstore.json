@@ -10,6 +10,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/Cash-AltStore/main/icon.png",
       "versions": [
         {
+          "version": "0.1.1",
+          "buildVersion": "99",
+          "date": "2026-12-07",
+          "localizedDescription": "Cash ora supporta italiano e inglese. Scegli la lingua dalle impostazioni di iOS. Le date usano lo stesso formato con il mese abbreviato in entrambe le lingue.",
+          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/v0.1.1/Cash-0.1.1.ipa",
+          "size": 41663876,
+          "sha256": "22fcfe2f3d70593064625eace4dd575669031cc67a1e2ac196da22435af12c26",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.0",
           "buildVersion": "98",
           "date": "2026-12-07",
