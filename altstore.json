@@ -10,6 +10,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/Cash-AltStore/main/icon.png",
       "versions": [
         {
+          "version": "0.1.2",
+          "buildVersion": "100",
+          "date": "2026-12-07",
+          "localizedDescription": "Riordina per trascinamento le categorie di entrata e uscita e le sottocategorie. Il nuovo ordine viene salvato nell’archivio e segue la sincronizzazione e i backup.",
+          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/v0.1.2/Cash-0.1.2.ipa",
+          "size": 41669562,
+          "sha256": "b262049bb77bc4e8225bf69e5247270257a54d3ec9b04d3e97b5731b3f5bb0c9",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "99",
           "date": "2026-12-07",
