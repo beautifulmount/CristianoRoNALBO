@@ -1,20 +1,21 @@
 {
-  "name": "beautifulmount Apps",
-  "website": "https://github.com/beautifulmount/Cash-AltStore",
+  "name": "NotSpending99ForDevAccount",
+  "website": "https://github.com/beautifulmount/NotSpending99ForDevAccount",
+  "iconURL": "https://raw.githubusercontent.com/beautifulmount/NotSpending99ForDevAccount/main/source-icon.png",
   "apps": [
     {
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
       "localizedDescription": "Gestisci entrate, uscite e risparmi su iPhone. Consulta il riepilogo dai widget e sincronizza i movimenti con Cash sul Mac tramite la rete locale.",
-      "iconURL": "https://raw.githubusercontent.com/beautifulmount/Cash-AltStore/main/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/beautifulmount/NotSpending99ForDevAccount/main/icon.png",
       "versions": [
         {
           "version": "0.1.3",
           "buildVersion": "101",
           "date": "2026-12-08",
           "localizedDescription": "I nuovi movimenti partono dal primo conto visibile nella Home. I conti esclusi dalla liquidità non incidono sui totali di entrate e uscite. Le ricorrenti mostrano la prossima scadenza e i giorni mancanti. Aggiunte 73 icone per categorie e sottocategorie.",
-          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/v0.1.3/Cash-0.1.3.ipa",
+          "downloadURL": "https://github.com/beautifulmount/NotSpending99ForDevAccount/releases/download/v0.1.3/Cash-0.1.3.ipa",
           "size": 41672537,
           "sha256": "25e67ce22f532f432ebe9cf3a0e32edd3d019e7452c071545d616b83f2ae2b04",
           "minOSVersion": "15.1"
@@ -24,7 +25,7 @@
           "buildVersion": "100",
           "date": "2026-12-07",
           "localizedDescription": "Riordina per trascinamento le categorie di entrata e uscita e le sottocategorie. Il nuovo ordine viene salvato nell’archivio e segue la sincronizzazione e i backup.",
-          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/v0.1.2/Cash-0.1.2.ipa",
+          "downloadURL": "https://github.com/beautifulmount/NotSpending99ForDevAccount/releases/download/v0.1.2/Cash-0.1.2.ipa",
           "size": 41669562,
           "sha256": "b262049bb77bc4e8225bf69e5247270257a54d3ec9b04d3e97b5731b3f5bb0c9",
           "minOSVersion": "15.1"
@@ -34,7 +35,7 @@
           "buildVersion": "99",
           "date": "2026-12-07",
           "localizedDescription": "Cash ora supporta italiano e inglese. Scegli la lingua dalle impostazioni di iOS. Le date usano lo stesso formato con il mese abbreviato in entrambe le lingue.",
-          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/v0.1.1/Cash-0.1.1.ipa",
+          "downloadURL": "https://github.com/beautifulmount/NotSpending99ForDevAccount/releases/download/v0.1.1/Cash-0.1.1.ipa",
           "size": 41663876,
           "sha256": "22fcfe2f3d70593064625eace4dd575669031cc67a1e2ac196da22435af12c26",
           "minOSVersion": "15.1"
@@ -44,7 +45,7 @@
           "buildVersion": "98",
           "date": "2026-12-07",
           "localizedDescription": "Il disegno dell’icona segue il tema di Cash. La Home di iPhone gestisce il passaggio tra le varianti chiara e scura.",
-          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/v0.1.0/Cash-0.1.0.ipa",
+          "downloadURL": "https://github.com/beautifulmount/NotSpending99ForDevAccount/releases/download/v0.1.0/Cash-0.1.0.ipa",
           "size": 41607747,
           "sha256": "2a9a29715a7dd8e0524fc32d32e98b8e2294b6a4f63112a754ac92f523cd4c1f",
           "minOSVersion": "15.1"
@@ -65,14 +66,14 @@
       "bundleIdentifier": "com.moodwod.personal",
       "developerName": "beautifulmount",
       "localizedDescription": "Registra gli allenamenti, tieni traccia dei tuoi progressi e usa il timer per WOD e intervalli.",
-      "iconURL": "https://raw.githubusercontent.com/beautifulmount/Cash-AltStore/main/moodwod-icon.png",
+      "iconURL": "https://raw.githubusercontent.com/beautifulmount/NotSpending99ForDevAccount/main/moodwod-icon.png",
       "versions": [
         {
           "version": "0.05",
           "buildVersion": "24",
           "date": "2026-12-08",
           "localizedDescription": "Il timer usa una rotella per selezionare round, serie e ripetizioni, con conferma e annullamento. Rimossi il conteggio delle modalità e i suggerimenti per minuti e secondi.",
-          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/moodwod-v0.05-build24/MoodWOD-0.05-build24-unsigned.ipa",
+          "downloadURL": "https://github.com/beautifulmount/NotSpending99ForDevAccount/releases/download/moodwod-v0.05-build24/MoodWOD-0.05-build24-unsigned.ipa",
           "size": 1326040,
           "sha256": "72ecf7d5f399a4aa6d31d412246583baff36c91f8358f7a2ebc80a36d01c9f69",
           "minOSVersion": "17.0"
