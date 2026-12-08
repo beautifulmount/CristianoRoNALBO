@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/NotSpending99ForDevAccount/main/icon.png",
       "versions": [
         {
+          "version": "0.1.5",
+          "buildVersion": "103",
+          "date": "2026-12-08",
+          "localizedDescription": "Puoi impostare un solo conto principale in Gestisci conti. Cash lo seleziona per i nuovi movimenti quando non hai già indicato un conto.",
+          "downloadURL": "https://github.com/beautifulmount/NotSpending99ForDevAccount/releases/download/v0.1.5/Cash-0.1.5.ipa",
+          "size": 41672343,
+          "sha256": "39826126d2483fead5bfcddd78223bf5c2fe68511dcb6b85f9ace5350158a940",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.4",
           "buildVersion": "102",
           "date": "2026-12-08",
