@@ -59,6 +59,29 @@
           "NSLocalNetworkUsageDescription": "Cash si collega al tuo Mac abbinato per sincronizzare i movimenti sulla stessa rete locale."
         }
       }
+    },
+    {
+      "name": "MoodWOD",
+      "bundleIdentifier": "com.moodwod.personal",
+      "developerName": "beautifulmount",
+      "localizedDescription": "Registra gli allenamenti, tieni traccia dei tuoi progressi e usa il timer per WOD e intervalli.",
+      "iconURL": "https://raw.githubusercontent.com/beautifulmount/Cash-AltStore/main/moodwod-icon.png",
+      "versions": [
+        {
+          "version": "0.05",
+          "buildVersion": "24",
+          "date": "2026-12-08",
+          "localizedDescription": "Il timer usa una rotella per selezionare round, serie e ripetizioni, con conferma e annullamento. Rimossi il conteggio delle modalità e i suggerimenti per minuti e secondi.",
+          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/moodwod-v0.05-build24/MoodWOD-0.05-build24-unsigned.ipa",
+          "size": 1326040,
+          "sha256": "72ecf7d5f399a4aa6d31d412246583baff36c91f8358f7a2ebc80a36d01c9f69",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ],
   "news": []
