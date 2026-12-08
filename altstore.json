@@ -10,6 +10,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/Cash-AltStore/main/icon.png",
       "versions": [
         {
+          "version": "0.1.4",
+          "buildVersion": "102",
+          "date": "2026-12-08",
+          "localizedDescription": "Categorie e sottocategorie si riordinano direttamente nei rispettivi elenchi, come i conti. La Home mostra i conti in verticale in tutti i temi.",
+          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/v0.1.4/Cash-0.1.4.ipa",
+          "size": 41671339,
+          "sha256": "c79e510323fd6cea42f2ac9bddacdd81061ed01b994aac2389948f75eaaed719",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.3",
           "buildVersion": "101",
           "date": "2026-12-08",
