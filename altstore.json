@@ -10,6 +10,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/Cash-AltStore/main/icon.png",
       "versions": [
         {
+          "version": "0.1.3",
+          "buildVersion": "101",
+          "date": "2026-12-08",
+          "localizedDescription": "I nuovi movimenti partono dal primo conto visibile nella Home. I conti esclusi dalla liquidità non incidono sui totali di entrate e uscite. Le ricorrenti mostrano la prossima scadenza e i giorni mancanti. Aggiunte 73 icone per categorie e sottocategorie.",
+          "downloadURL": "https://github.com/beautifulmount/Cash-AltStore/releases/download/v0.1.3/Cash-0.1.3.ipa",
+          "size": 41672537,
+          "sha256": "25e67ce22f532f432ebe9cf3a0e32edd3d019e7452c071545d616b83f2ae2b04",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.2",
           "buildVersion": "100",
           "date": "2026-12-07",
