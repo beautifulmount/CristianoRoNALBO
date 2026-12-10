@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.7",
+          "buildVersion": "105",
+          "date": "2026-12-10",
+          "localizedDescription": "Puoi modificare un movimento o una singola rata ricorrente e salvare un importo di 0 €.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.7/Cash-0.1.7.ipa",
+          "size": 41672079,
+          "sha256": "091910281d80b787a5a764b40c8de8577f977a380658cb1690a09664511caf58",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "104",
           "date": "2026-12-09",
