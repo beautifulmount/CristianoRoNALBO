@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.10",
+          "buildVersion": "108",
+          "date": "2026-12-11",
+          "localizedDescription": "Wallet registra automaticamente i movimenti con parole chiave univoche. In Statistiche puoi confrontare due o tre mesi finanziari.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.10/Cash-0.1.10.ipa",
+          "size": 41696609,
+          "sha256": "93b0d2b44486afed3305d22c62076b6b69953f6c94915d26aecc361887f26632",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.8",
           "buildVersion": "106",
           "date": "2026-12-10",
