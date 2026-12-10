@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.8",
+          "buildVersion": "106",
+          "date": "2026-12-10",
+          "localizedDescription": "Lampo suggerisce la categoria dalle parole nella notifica. Personalizza le associazioni in Impostazioni → Transazioni → Parole chiave.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.8/Cash-0.1.8.ipa",
+          "size": 41686143,
+          "sha256": "19af7be2a8753b90a95324613e7d69a34d69939b6e191a0071397ad8cc6ebf10",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.7",
           "buildVersion": "105",
           "date": "2026-12-10",
