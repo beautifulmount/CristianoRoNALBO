@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.11",
+          "buildVersion": "109",
+          "date": "2026-12-11",
+          "localizedDescription": "Trova movimento apre la ricerca e i filtri. La lista si posiziona sui movimenti di oggi o sull’ultima data precedente disponibile.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.11/Cash-0.1.11.ipa",
+          "size": 41699475,
+          "sha256": "7b2e9d4b1b7f3b0a5e3a690233f1e90f0f03b56608939e4f02c31c14331a71e6",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.10",
           "buildVersion": "108",
           "date": "2026-12-11",
