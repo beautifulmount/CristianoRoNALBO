@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.13",
+          "buildVersion": "111",
+          "date": "2026-12-11",
+          "localizedDescription": "In fondo a Impostazioni è visibile la versione di Cash.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.13/Cash-0.1.13.ipa",
+          "size": 41699727,
+          "sha256": "6f720b5a484e157e8b1e05054d3cdd781a486d1f758e37b9ba9dc2094d164822",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.12",
           "buildVersion": "110",
           "date": "2026-12-11",
