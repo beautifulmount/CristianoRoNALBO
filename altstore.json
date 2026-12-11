@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.12",
+          "buildVersion": "110",
+          "date": "2026-12-11",
+          "localizedDescription": "Trova movimento usa il colore del tema. Il giorno corrente appare in cima al primo accesso e la lista conserva la posizione durante la sessione.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.12/Cash-0.1.12.ipa",
+          "size": 41700013,
+          "sha256": "c79b9dec2dbd4a810de11212c1da16dfb9c8ebe13ba98ce72088e11039e2f7ae",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.11",
           "buildVersion": "109",
           "date": "2026-12-11",
