@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.14",
+          "buildVersion": "112",
+          "date": "2026-12-11",
+          "localizedDescription": "Al primo accesso a Movimenti l’elenco scorre fino a oggi o al giorno precedente disponibile.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.14/Cash-0.1.14.ipa",
+          "size": 41699650,
+          "sha256": "5b9cb0c5d2183afcc8bc55fc3860abcbda61ecbac6fd37a678ae460582306fc2",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.13",
           "buildVersion": "111",
           "date": "2026-12-11",
