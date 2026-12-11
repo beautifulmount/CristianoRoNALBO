@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.15",
+          "buildVersion": "113",
+          "date": "2026-12-11",
+          "localizedDescription": "Lo scorrimento iniziale di Movimenti rallenta e si ferma gradualmente sulla data.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.15/Cash-0.1.15.ipa",
+          "size": 41700648,
+          "sha256": "abf6d706fc7be73bd8ae98789659a2f4c59e2e5b87042a3407f703cb7ba10acb",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.14",
           "buildVersion": "112",
           "date": "2026-12-11",
