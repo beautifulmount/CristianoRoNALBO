@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.18",
+          "buildVersion": "116",
+          "date": "2026-12-12",
+          "localizedDescription": "Wallet distingue i numeri del nome dell’esercente dall’importo. Transazioni è più compatta e Comando Rapido ha una pagina dedicata.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.18/Cash-0.1.18.ipa",
+          "size": 41701411,
+          "sha256": "6c522abde95c6ee81e93ec93b29b88f97c537447eca23d1703caf58325d0eb87",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.17",
           "buildVersion": "115",
           "date": "2026-12-12",
