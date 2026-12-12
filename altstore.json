@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.21",
+          "buildVersion": "119",
+          "date": "2026-12-12",
+          "localizedDescription": "La sincronizzazione Mac presenta una scheda introduttiva. I titoli di Personalizza, Transazioni, Sincronizzazione Mac e Backup settimanali sono centrati e dorati. Il titolo di Report mensile usa lo stesso colore.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.21/Cash-0.1.21.ipa",
+          "size": 41687726,
+          "sha256": "438902118d8e7293382cc3fae7c41fdb082c954dc5cea059bdde9f6d97241363",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.20",
           "buildVersion": "118",
           "date": "2026-12-12",
