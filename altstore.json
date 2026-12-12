@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.23",
+          "buildVersion": "121",
+          "date": "2026-12-13",
+          "localizedDescription": "Titoli centrati in Movimenti, Statistiche e Impostazioni. Lo scorrimento automatico dei movimenti lascia la barra alla dimensione normale. Il refresh della Home aggiorna i dati senza riavviare Cash. La sezione In arrivo mostra direttamente gli eventi sotto il titolo.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.23/Cash-0.1.23.ipa",
+          "size": 41687628,
+          "sha256": "e54eb9baa7105af7724bc70ee98913f430b261eda2a6f9d62702c2b9d57fc18f",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.21",
           "buildVersion": "119",
           "date": "2026-12-12",
