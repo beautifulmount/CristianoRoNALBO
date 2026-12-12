@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.16",
+          "buildVersion": "114",
+          "date": "2026-12-12",
+          "localizedDescription": "Totale mensile delle ricorrenti più compatto e testi del mese finanziario più brevi.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.16/Cash-0.1.16.ipa",
+          "size": 41700527,
+          "sha256": "09467cc884d7ff823dbefaacdec078870e94bee6153c3630906314be6587942e",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.15",
           "buildVersion": "113",
           "date": "2026-12-11",
