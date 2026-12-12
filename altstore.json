@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.17",
+          "buildVersion": "115",
+          "date": "2026-12-12",
+          "localizedDescription": "Periodo e saldo centrati in Home. Nei conti è disponibile la proiezione a fine mese finanziario.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.17/Cash-0.1.17.ipa",
+          "size": 41701175,
+          "sha256": "9056eb53d76d72356ae1e4bc40258853e5ffa595bb6fc0d7eae7c28397569c0a",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.16",
           "buildVersion": "114",
           "date": "2026-12-12",
