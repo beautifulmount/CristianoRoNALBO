@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.19",
+          "buildVersion": "117",
+          "date": "2026-12-12",
+          "localizedDescription": "La scelta tra Chiaro, Scuro e Sistema si trova in Impostazioni → Personalizza → Temi.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.19/Cash-0.1.19.ipa",
+          "size": 41700710,
+          "sha256": "72cc09cea8a9134d985aa0d28495d6c7d43a56b834283d68fe9c1b983c251c5c",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.18",
           "buildVersion": "116",
           "date": "2026-12-12",
