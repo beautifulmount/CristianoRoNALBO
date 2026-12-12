@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.24",
+          "buildVersion": "122",
+          "date": "2026-12-13",
+          "localizedDescription": "La Home mostra la rotellina senza spostare la schermata. I selettori di Movimenti e Statistiche hanno la stessa altezza e più spazio sotto il titolo. Mese finanziario è più vicino al titolo. Le schede aggiornano i dati al termine della transizione.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.24/Cash-0.1.24.ipa",
+          "size": 41690445,
+          "sha256": "c8515c885ad42e293cd49b2e6b4e70d201f42b575ad6ce15288f9df3d3b9cb69",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.23",
           "buildVersion": "121",
           "date": "2026-12-13",
