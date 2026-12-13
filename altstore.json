@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "La schermata di avvio riprende i colori del tema di Cash e la modalità chiara o scura scelta nell’app.",
+      "localizedDescription": "Cash mostra il tema salvato prima di caricare la Home. La dissolvenza finale dura un secondo.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.32",
+          "buildVersion": "130",
+          "date": "2026-12-13",
+          "localizedDescription": "Cash mostra il tema salvato prima di caricare la Home. La dissolvenza finale dura un secondo.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.32/Cash-0.1.32.ipa",
+          "size": 41858193,
+          "sha256": "abb09cf2f5f01c321ee92ee896d1a58e40096c993ddcb4777086cdf2538f5500",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.31",
           "buildVersion": "129",
