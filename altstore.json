@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "In Temi, il passaggio fra Stile di Cash e Icona dell’app scorre lateralmente, con il selettore e il contenuto sincronizzati.",
+      "localizedDescription": "Cash riconosce le parole chiave di Wallet anche quando il nome dell’esercente e l’importo arrivano senza uno spazio.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.36",
+          "buildVersion": "134",
+          "date": "2026-12-14",
+          "localizedDescription": "Cash riconosce le parole chiave di Wallet anche quando il nome dell’esercente e l’importo arrivano senza uno spazio.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.36/Cash-0.1.36.ipa",
+          "size": 41857442,
+          "sha256": "f130645ba20cd9a90311c7267782c6946bd760d002945ca3890c7804d766fe9c",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.35",
           "buildVersion": "133",
