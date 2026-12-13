@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.26",
+          "buildVersion": "124",
+          "date": "2026-12-13",
+          "localizedDescription": "Movimenti e Statistiche fanno scorrere lateralmente i contenuti quando si cambia selezione. Trova movimento e Nuova ricorrente hanno le stesse dimensioni e il testo centrato.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.26/Cash-0.1.26.ipa",
+          "size": 41694664,
+          "sha256": "0225618a206ebdbea8397a419bd6cac12a1942cc5930fa98380b6b32cce23488",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.25",
           "buildVersion": "123",
           "date": "2026-12-13",
