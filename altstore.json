@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "La dissolvenza iniziale verso la Home dura 420 ms. Nell’editor delle categorie l’icona è accanto al nome. La tavolozza offre 36 colori e il catalogo raccoglie 258 icone suddivise per tema.",
+      "localizedDescription": "La dissolvenza iniziale verso la Home dura un secondo e parte appena i contenuti sono pronti.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.30",
+          "buildVersion": "128",
+          "date": "2026-12-13",
+          "localizedDescription": "La dissolvenza iniziale verso la Home dura un secondo e parte appena i contenuti sono pronti.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.30/Cash-0.1.30.ipa",
+          "size": 41851769,
+          "sha256": "97596374c9c3de2aff54b220576d0f1dbed088fbae0b175400b00ffc2873e2be",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.29",
           "buildVersion": "127",
