@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "Cash mostra il tema salvato prima di caricare la Home. La dissolvenza finale dura un secondo.",
+      "localizedDescription": "Personalizza ha una scheda introduttiva. Temi mostra anteprime più compatte e icone più piccole. Le pagine delle impostazioni usano transizioni più uniformi.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.33",
+          "buildVersion": "131",
+          "date": "2026-12-13",
+          "localizedDescription": "Personalizza ha una scheda introduttiva. Temi mostra anteprime più compatte e icone più piccole. Le pagine delle impostazioni usano transizioni più uniformi.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.33/Cash-0.1.33.ipa",
+          "size": 41856841,
+          "sha256": "40794da5ac31a93f980d8f347c479a9f135a0316122e9fbbd4b5a8d8357bc885",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.32",
           "buildVersion": "130",
