@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.25",
+          "buildVersion": "123",
+          "date": "2026-12-13",
+          "localizedDescription": "La Home mostra la rotellina durante il trascinamento e richiude lo spazio al termine del refresh. Il selettore Mese, Anno e Confronto riprende la grafica di Tutti e Ricorrenti, con un’icona per ogni voce.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.25/Cash-0.1.25.ipa",
+          "size": 41693496,
+          "sha256": "e91a08e6922888bb5a78e300a9264ae5f51525e561daf42780be42f841ee33b8",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.24",
           "buildVersion": "122",
           "date": "2026-12-13",
