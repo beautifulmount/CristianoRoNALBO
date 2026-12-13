@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.28",
+          "buildVersion": "126",
+          "date": "2026-12-13",
+          "localizedDescription": "Cash si apre con la scritta CASH in oro su fondo scuro. Una dissolvenza mostra la Home dopo il caricamento dei dati e della preferenza di visibilità dei saldi.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.28/Cash-0.1.28.ipa",
+          "size": 41849771,
+          "sha256": "927a83a8b454d060ef96db2cb38d074f633414f822da7389d57c729cd2cef049",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.27",
           "buildVersion": "125",
           "date": "2026-12-13",
