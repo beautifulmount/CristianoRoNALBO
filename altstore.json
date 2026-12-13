@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "Le pagine di Impostazioni scorrono lateralmente con lo stesso ritmo di Home e Movimenti. In Nuova categoria, icona e nome sono sulla stessa riga per Entrate e Uscite.",
+      "localizedDescription": "In Temi, il passaggio fra Stile di Cash e Icona dell’app scorre lateralmente, con il selettore e il contenuto sincronizzati.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.35",
+          "buildVersion": "133",
+          "date": "2026-12-13",
+          "localizedDescription": "In Temi, il passaggio fra Stile di Cash e Icona dell’app scorre lateralmente, con il selettore e il contenuto sincronizzati.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.35/Cash-0.1.35.ipa",
+          "size": 41857403,
+          "sha256": "00c1e0670233dbfaedaf35730661641169c6e1d443598459a462e3abce72a3c9",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.34",
           "buildVersion": "132",
