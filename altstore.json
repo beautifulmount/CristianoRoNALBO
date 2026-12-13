@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.27",
+          "buildVersion": "125",
+          "date": "2026-12-13",
+          "localizedDescription": "La Home mostra da subito la preferenza di visibilità, i dati e il mese finanziario salvati. Movimenti ha pulsanti allineati e una scheda del totale ricorrenti più compatta.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.27/Cash-0.1.27.ipa",
+          "size": 41695665,
+          "sha256": "6a71bd679ecc30d577d0c6fcd938b7873ab63d6a42fd7870a72ca57d0a04e906",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.26",
           "buildVersion": "124",
           "date": "2026-12-13",
