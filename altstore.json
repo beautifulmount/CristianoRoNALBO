@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "Gestisci entrate, uscite e risparmi su iPhone. Consulta il riepilogo dai widget e sincronizza i movimenti con Cash sul Mac tramite la rete locale.",
+      "localizedDescription": "La dissolvenza iniziale verso la Home dura 420 ms. Nell’editor delle categorie l’icona è accanto al nome. La tavolozza offre 36 colori e il catalogo raccoglie 258 icone suddivise per tema.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.29",
+          "buildVersion": "127",
+          "date": "2026-12-13",
+          "localizedDescription": "La dissolvenza iniziale verso la Home dura 420 ms. Nell’editor delle categorie l’icona è accanto al nome. La tavolozza offre 36 colori e il catalogo raccoglie 258 icone suddivise per tema.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.29/Cash-0.1.29.ipa",
+          "size": 41851800,
+          "sha256": "fbd10d507c3e60fe25893d8c2e9a9d163f1780579df70473eb95c0263625ad0a",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.28",
           "buildVersion": "126",
