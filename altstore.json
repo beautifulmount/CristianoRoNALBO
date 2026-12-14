@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "In Lampo puoi riconoscere una carta di credito dal titolo della notifica. Cash conserva la data d’acquisto e programma l’addebito sul conto al 10 del mese successivo, con il badge C.",
+      "localizedDescription": "L’opzione Carta di credito è disponibile per le nuove uscite manuali e per le notifiche in Lampo senza titolo. L’addebito va al 10 del mese successivo e ha il badge C.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.39",
+          "buildVersion": "137",
+          "date": "2026-12-14",
+          "localizedDescription": "L’opzione Carta di credito è disponibile per le nuove uscite manuali e per le notifiche in Lampo senza titolo. L’addebito va al 10 del mese successivo e ha il badge C.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.39/Cash-0.1.39.ipa",
+          "size": 41873107,
+          "sha256": "7948ba8bc3c1735d7f3c88acdc12adca731a3a732d3621c94bb3e77a2c1daebc",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.38",
           "buildVersion": "136",
