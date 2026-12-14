@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "L’opzione Carta di credito è disponibile per le nuove uscite manuali e per le notifiche in Lampo senza titolo. L’addebito va al 10 del mese successivo e ha il badge C.",
+      "localizedDescription": "Sei nuovi temi in chiaro e scuro con sfondi astratti per il saldo. Marea, Solstizio, Opale, Cobalto, Seta e Grafene si aggiungono ai quattro stili esistenti. Origami e Salvadanaio sono due nuove icone a colori fissi. Il layout delle pagine resta invariato.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.40",
+          "buildVersion": "138",
+          "date": "2026-12-14",
+          "localizedDescription": "Sei nuovi temi in chiaro e scuro con sfondi astratti per il saldo. Marea, Solstizio, Opale, Cobalto, Seta e Grafene si aggiungono ai quattro stili esistenti. Origami e Salvadanaio sono due nuove icone a colori fissi. Il layout delle pagine resta invariato.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.40/Cash-0.1.40.ipa",
+          "size": 49804645,
+          "sha256": "813de61740b8022e2ddd7bc7f9565f92c71e1e9695ff993cb1b7466297271ef2",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.39",
           "buildVersion": "137",
