@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "Cash 0.1.40 (140) — Anteprima. Apri Impostazioni → Pianificazione e analisi per provare budget, obiettivi, scadenze e controlli sui movimenti. Da Personalizza Home puoi attivare Liquidità netta, Ritmo di spesa e Avvisi budget. Esporta un backup prima di aggiornare.",
+      "localizedDescription": "Cash 0.1.40 (141) — Anteprima. Inserimento dei movimenti con campi subito visibili, saldo centrato anche con la previsione, carattere di Classico per tutti i temi e una Home più semplice da personalizzare.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.40",
+          "buildVersion": "141",
+          "date": "2026-12-14",
+          "localizedDescription": "Anteprima del 14 dicembre 2026 · Novità rispetto alla build 140\n\nHome e personalizzazione\n\n• Saldo centrato. La dicitura “Saldo attuale” e l’importo restano al centro anche quando la previsione di fine mese è nella stessa scheda. L’allineamento vale anche per Origami e per l’anteprima nelle impostazioni.\n• Personalizza Home. La scheda “Sezioni” raccoglie i comandi per mostrare, nascondere e riordinare i blocchi della Home. Le righe sono più compatte e puoi trascinarle tenendole premute. In “Saldo e privacy” trovi lo stile del saldo, l’anteprima, l’oscuramento degli importi e la protezione con Face ID o codice. Puoi passare da una scheda all’altra e salvare tutte le modifiche insieme.\n\nAspetto e impostazioni\n\n• Carattere uniforme. Tutti gli 11 temi usano il carattere di sistema di Classico per titoli, importi ed elenchi. Cambiando tema restano distinti i colori, gli sfondi e le finiture delle schede.\n• Titoli centrati. Temi, Widget, Gestisci categorie e Budget mensile hanno la stessa intestazione. Il titolo è dorato in Classico e segue il colore di accento negli altri temi.\n• Mese finanziario. L’apertura e la chiusura del selettore del giorno iniziale sono animate, anche dopo il salvataggio. Se in iOS è attiva la riduzione del movimento, il passaggio è immediato.\n\nInserimento dei movimenti\n\n• Campi subito visibili. Tornano l’importo con il colore dell’entrata o dell’uscita, la data e i controlli per la ricorrenza, seguiti da descrizione, categoria, eventuale sottocategoria, conto e note. Puoi selezionare le opzioni direttamente senza aprire e richiudere ogni riga.\n• Il conto principale resta preselezionato per i nuovi movimenti. Restano disponibili la scorciatoia per i trasferimenti, i preferiti, i tag, le ripartizioni per categoria e i rimborsi collegati.\n\nPrima di installare l’anteprima, esporta un backup da Cash. La build 140 e la stabile 138 restano disponibili.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.40-preview141/Cash-0.1.40-preview141.ipa",
+          "size": 50348750,
+          "sha256": "ce0be0bbf9604ee7dcd05299c3bde917632c272499f2dc797185197b2a248812",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.40",
           "buildVersion": "140",
