@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "Sei nuovi temi in chiaro e scuro con sfondi astratti per il saldo. Marea, Solstizio, Opale, Cobalto, Seta e Grafene si aggiungono ai quattro stili esistenti. Origami e Salvadanaio sono due nuove icone a colori fissi. Il layout delle pagine resta invariato.",
+      "localizedDescription": "Anteprima del tema Origami e del nuovo layout di Cash. Saldo e previsione insieme, riepilogo compatto, statistiche più leggibili, netto giornaliero e scadenze in evidenza. Aggiornati anche inserimento, gestione conti e impostazioni.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.40",
+          "buildVersion": "139",
+          "date": "2026-12-14",
+          "localizedDescription": "Anteprima del tema Origami e del nuovo layout di Cash. Saldo e previsione insieme, riepilogo compatto, statistiche più leggibili, netto giornaliero e scadenze in evidenza. Aggiornati anche inserimento, gestione conti e impostazioni.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.40-preview139/Cash-0.1.40-preview139.ipa",
+          "size": 50270891,
+          "sha256": "f35b05cdd7b0f60b180c4467800d0dc95076a7a24b7dc699f20418acbd73df0c",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.40",
           "buildVersion": "138",
