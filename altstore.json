@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "Cash usa il Titolo delle notifiche Wallet e PayPal per abbinare il conto. La guida di Comandi Rapidi mostra le tre variabili Titolo, Sottotitolo e Corpo.",
+      "localizedDescription": "In Lampo puoi riconoscere una carta di credito dal titolo della notifica. Cash conserva la data d’acquisto e programma l’addebito sul conto al 10 del mese successivo, con il badge C.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.38",
+          "buildVersion": "136",
+          "date": "2026-12-14",
+          "localizedDescription": "In Lampo puoi riconoscere una carta di credito dal titolo della notifica. Cash conserva la data d’acquisto e programma l’addebito sul conto al 10 del mese successivo, con il badge C.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.38/Cash-0.1.38.ipa",
+          "size": 41873176,
+          "sha256": "186796081a666fa0ceb9e40225dd717248ad139be6d848ff0f509cc7d5ff979e",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.37",
           "buildVersion": "135",
