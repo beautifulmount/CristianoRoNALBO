@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "Cash riconosce le parole chiave di Wallet anche quando il nome dell’esercente e l’importo arrivano senza uno spazio.",
+      "localizedDescription": "Cash usa il Titolo delle notifiche Wallet e PayPal per abbinare il conto. La guida di Comandi Rapidi mostra le tre variabili Titolo, Sottotitolo e Corpo.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.37",
+          "buildVersion": "135",
+          "date": "2026-12-14",
+          "localizedDescription": "Cash usa il Titolo delle notifiche Wallet e PayPal per abbinare il conto. La guida di Comandi Rapidi mostra le tre variabili Titolo, Sottotitolo e Corpo.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.37/Cash-0.1.37.ipa",
+          "size": 41870872,
+          "sha256": "1241ef79e3af48b7f522c5644b799d114cc3081a5407d8bab2f6b21ff151564b",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.36",
           "buildVersion": "134",
