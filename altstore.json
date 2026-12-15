@@ -12,6 +12,16 @@
       "versions": [
         {
           "version": "0.1.40",
+          "buildVersion": "146",
+          "date": "2026-12-15",
+          "localizedDescription": "Personalizza Home\n\n• La miniatura mostra la Home completa con il tema scelto. Tocca l’anteprima per ingrandirla. Gli importi e i movimenti sono di esempio, così puoi provare diverse disposizioni senza mostrare i tuoi dati.\n• Trascina una sezione per spostarla. La miniatura si aggiorna durante il riordino ed evidenzia la sezione che stai spostando.\n• Tocca l’occhio per mostrare o nascondere una voce. Saldo attuale e previsione di fine mese si spostano insieme, ma puoi scegliere separatamente quale dei due mostrare.\n• Tocca Salva per applicare le modifiche alla Home.\n\nMese finanziario\n\nIn Impostazioni → Gestione → Mese finanziario trovi una breve spiegazione in italiano e inglese. Se ricevi lo stipendio il 27, ad esempio, puoi raggruppare entrate e uscite dal 27 al 26 del mese successivo. Cambia il giorno di inizio per vedere le date del periodo prima di salvare.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.40-build146/Cash-0.1.40-build146.ipa",
+          "size": 51663270,
+          "sha256": "e959cd842f1f65d8d3a0941c5f1dce754d25e30339bccc235c8b09800c0e4af7",
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "0.1.40",
           "buildVersion": "145",
           "date": "2026-12-15",
           "localizedDescription": "Font personalizzabili\n\nApri Impostazioni → Gestione → Personalizza → Font. Puoi scegliere tra SF Pro, SF Pro Rounded, Inter, DM Sans, Nunito, Manrope, Avenir Next, Georgia, Palatino e Menlo.\n\n• Seleziona un carattere per l’interfaccia e, se vuoi, uno diverso per gli importi. Con “Come interfaccia” gli importi seguono il carattere principale.\n• Prova quattro dimensioni dal 90% al 120% e cinque pesi da leggero a grassetto. Automatico mantiene i pesi originali. I pesi effettivi dipendono dal carattere scelto.\n• Controlla l’anteprima di saldo, spesa e risparmio. Tocca Salva per applicare le preferenze senza riavviare Cash. Per tornare allo stile originale, tocca Ripristina predefiniti e poi Salva.\n• Le preferenze sono locali e indipendenti dal tema. I caratteri sono disponibili offline. I widget mantengono lo stile di sistema.\n\nMese finanziario\n\nIn Impostazioni → Gestione il giorno di inizio resta visibile accanto alla voce Mese finanziario. Un tocco apre la pagina dedicata. Inserisci un giorno da 1 a 31 e controlla l’intervallo prima di salvare. Tornando indietro senza salvare, il giorno non cambia.\n\nPersonalizza Home\n\nRivisto l’allineamento degli interruttori con le rispettive etichette, anche nella scheda che riunisce saldo e previsione. I due interruttori restano indipendenti.\n\nPrima di aggiornare esporta un backup completo da Impostazioni → Dati. Aggiorna Cash senza disinstallarla.",
