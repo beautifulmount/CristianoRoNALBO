@@ -12,6 +12,16 @@
       "versions": [
         {
           "version": "0.1.40",
+          "buildVersion": "148",
+          "date": "2026-12-15",
+          "localizedDescription": "Nuovo movimento\n\n• Tocca Trasferimento accanto a Uscita ed Entrata per aprire il modulo di trasferimento tra conti.\n• L’interruttore Carta di credito è sotto la scelta del conto. La preferenza per mostrarlo è in fondo a Impostazioni → Transazioni.\n• Gli interruttori di ricorrenza e carta di credito sono centrati nelle rispettive righe.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.40-build148/Cash-0.1.40-build148.ipa",
+          "size": 51663479,
+          "sha256": "4fe63129086467c3493cf42e91ed83110d6c6367136191ba6e40f794db4cb48c",
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "0.1.40",
           "buildVersion": "147",
           "date": "2026-12-15",
           "localizedDescription": "Carta di credito\n\n• In Nuovo movimento, sotto Rendi ricorrente, trovi l’interruttore Carta di credito per le nuove uscite. Attivalo per vedere la data di addebito, il 10 del mese successivo all’acquisto.\n• Una spesa può essere ricorrente oppure avere un addebito differito su carta. Attivando una delle due opzioni si disattiva l’altra.\n• Per nascondere l’interruttore vai in Impostazioni → Transazioni e disattiva Mostra “Carta di credito”. La scelta è salvata sul dispositivo. I movimenti già registrati e le associazioni Wallet restano invariati.\n\nIntestazioni e Personalizza Home\n\n• I titoli di Home e Impostazioni rimangono visibili mentre scorri, come in Statistiche. Anche i comandi per oscurare i saldi e personalizzare la Home restano a portata di mano.\n• In Personalizza Home la lista delle sezioni ha più spazio. Tocca Anteprima accanto a Salva per aprire il pannello con la disposizione che stai provando e importi di esempio. Chiudi il pannello per continuare a modificare la lista, poi tocca Salva per confermare.",
