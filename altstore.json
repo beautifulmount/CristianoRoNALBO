@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "Cash 0.1.40 (142) — Anteprima basata sulla 138 con tema Origami, carattere di Classico e mese finanziario in Gestione → Personalizza. Prima di aggiornare dalla 140 o 141 esporta un backup. Le funzioni sperimentali di pianificazione e ripartizione delle spese non sono incluse.",
+      "localizedDescription": "Cash 0.1.40 (143) — Correzione per l’apertura degli archivi con una configurazione Home delle anteprime 140 e 141. Se Cash si blocca all’avvio, aggiorna senza disinstallare l’app.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.40",
+          "buildVersion": "143",
+          "date": "2026-12-15",
+          "localizedDescription": "Anteprima correttiva del 15 dicembre 2026\n\nSe Cash si blocca sulla schermata “Archivio locale”, aggiorna l’app esistente senza disinstallarla. Se riesci già ad aprire Cash, esporta un backup prima di aggiornare.\n\nCorrezione dell’apertura dell’archivio\n\nLa build 142 poteva mostrare “Archivio di prova non valido: dati conservati” su iPhone precedentemente abbinati al Mac. Il problema si verificava quando la configurazione della Home salvata dalle build 140 o 141 conteneva le schede Liquidità netta, Ritmo di spesa e Avvisi budget.\n\nLa 143 riconosce queste tre sezioni, conserva la configurazione originale separatamente e mostra le sezioni disponibili nella 142 rispettandone ordine e visibilità. Restano attivi i controlli sugli archivi danneggiati e sulle sezioni sconosciute.\n\nDopo l’aggiornamento\n\n• Puoi usare la 143 anche se non hai mai abbinato Cash a un Mac. Non è necessario configurare la sincronizzazione.\n• Layout, temi, icone e funzioni disponibili restano quelli della 142.\n• Se il messaggio persiste, lascia installata l’app e conserva eventuali backup. La correzione riguarda la specifica incompatibilità della Home descritta sopra.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.40-preview143/Cash-0.1.40-preview143.ipa",
+          "size": 50135922,
+          "sha256": "41859fab7610a7e7f23ce665609cd26d601be77b61d42c127d24584ac362a207",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.40",
           "buildVersion": "142",
