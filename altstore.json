@@ -7,9 +7,19 @@
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
-      "localizedDescription": "Cash 0.1.40 (143) — Correzione per l’apertura degli archivi con una configurazione Home delle anteprime 140 e 141. Se Cash si blocca all’avvio, aggiorna senza disinstallare l’app.",
+      "localizedDescription": "Gestisci conti, entrate, spese e budget anche offline. Consulta le prossime scadenze, confronta il saldo con la previsione di fine mese e personalizza la Home. Puoi sincronizzare l’archivio con Cash Mac sulla rete locale.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
+        {
+          "version": "0.1.40",
+          "buildVersion": "144",
+          "date": "2026-12-15",
+          "localizedDescription": "Home\n\n• Saldo attuale e previsione di fine mese condividono una scheda. Il saldo rimane centrato e un tocco sulla previsione apre il dettaglio. Puoi riordinare la scheda come un unico elemento e nascondere le due voci separatamente.\n• Entrate, uscite, risparmio e disponibilità iniziale sono riuniti in un riepilogo a due colonne.\n• In Personalizza Home trovi le schede Sezioni e Privacy. La visualizzazione del saldo è sempre compatta, anche se in precedenza avevi selezionato quella essenziale.\n\nImpostazioni e aspetto\n\n• Le voci di Gestione e Dati sono raggruppate con divisori sottili e icone colorate. Lo stesso stile delle icone identifica conti, movimenti, ricorrenze e trasferimenti.\n• Mese finanziario si trova in Impostazioni → Gestione. Il giorno impostato è visibile nella riga. Tocca per modificarlo e controllare il periodo prima di salvare.\n• Temi, Widget, Gestisci categorie e Budget mensili usano la stessa intestazione centrata di Personalizza.\n• Chi aggiorna dalla 138 trova anche il tema Origami e il carattere di Classico su tutti i temi.\n\nCompatibilità\n\nLa 144 include la correzione della 143 per gli archivi abbinati al Mac con una configurazione Home delle anteprime 140 e 141. Le funzioni sperimentali di pianificazione, tag, ripartizioni e rimborsi collegati non fanno parte di questa versione.\n\nAggiorna Cash senza disinstallarla. Se riesci ad aprire l’app, esporta prima un backup completo da Impostazioni → Dati.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.40-build144/Cash-0.1.40-build144.ipa",
+          "size": 50135474,
+          "sha256": "9e02fbc3dd334e277f87828046a16aef554b170bc18fbdbefe818539f77b19ef",
+          "minOSVersion": "15.1"
+        },
         {
           "version": "0.1.40",
           "buildVersion": "143",
