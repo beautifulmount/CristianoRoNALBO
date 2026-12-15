@@ -12,6 +12,16 @@
       "versions": [
         {
           "version": "0.1.40",
+          "buildVersion": "149",
+          "date": "2026-12-15",
+          "localizedDescription": "Liquid Glass e riflessi sul saldo\n\n• In Impostazioni → Personalizza → Temi trovi Liquid Glass in chiaro e scuro, con riflessi azzurri e viola, saldo traslucido, schede satinate e barra inferiore sfocata su iOS.\n• Classico, Smeraldo, Minimal e Aurora hanno nuovi effetti sul saldo. Il Classico ha un ventaglio dorato, Smeraldo ha venature verdi, Minimal ha una fascia satinata e Aurora ha scie viola e turchesi.\n\nNuovo movimento\n\n• Il modulo compatto tiene vicini importo, data, descrizione e salvataggio. Categorie, sottocategorie e conti scorrono orizzontalmente.\n• La stella apre i Preferiti. Il pulsante Ricorrenza apre i dettagli in un pannello. Carta di credito resta vicino al conto e puoi scegliere se mostrarla dalle impostazioni delle transazioni.\n\nPersonalizza Home\n\n• La schermata mostra direttamente la lista delle sezioni e il pulsante Salva. L’anteprima è stata rimossa.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.40-build149/Cash-0.1.40-build149.ipa",
+          "size": 52565945,
+          "sha256": "1f79490c43c69654e6d9e04a4ddf90cd028be64eb2bcd4bfd15fab82ef44e075",
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "0.1.40",
           "buildVersion": "148",
           "date": "2026-12-15",
           "localizedDescription": "Nuovo movimento\n\n• Tocca Trasferimento accanto a Uscita ed Entrata per aprire il modulo di trasferimento tra conti.\n• L’interruttore Carta di credito è sotto la scelta del conto. La preferenza per mostrarlo è in fondo a Impostazioni → Transazioni.\n• Gli interruttori di ricorrenza e carta di credito sono centrati nelle rispettive righe.",
