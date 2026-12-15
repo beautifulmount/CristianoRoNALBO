@@ -12,6 +12,16 @@
       "versions": [
         {
           "version": "0.1.40",
+          "buildVersion": "147",
+          "date": "2026-12-15",
+          "localizedDescription": "Carta di credito\n\n• In Nuovo movimento, sotto Rendi ricorrente, trovi l’interruttore Carta di credito per le nuove uscite. Attivalo per vedere la data di addebito, il 10 del mese successivo all’acquisto.\n• Una spesa può essere ricorrente oppure avere un addebito differito su carta. Attivando una delle due opzioni si disattiva l’altra.\n• Per nascondere l’interruttore vai in Impostazioni → Transazioni e disattiva Mostra “Carta di credito”. La scelta è salvata sul dispositivo. I movimenti già registrati e le associazioni Wallet restano invariati.\n\nIntestazioni e Personalizza Home\n\n• I titoli di Home e Impostazioni rimangono visibili mentre scorri, come in Statistiche. Anche i comandi per oscurare i saldi e personalizzare la Home restano a portata di mano.\n• In Personalizza Home la lista delle sezioni ha più spazio. Tocca Anteprima accanto a Salva per aprire il pannello con la disposizione che stai provando e importi di esempio. Chiudi il pannello per continuare a modificare la lista, poi tocca Salva per confermare.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.40-build147/Cash-0.1.40-build147.ipa",
+          "size": 51663277,
+          "sha256": "155da1f5c7cca7c7a37d5722dc8b853053309248af2cd028423e3e187bc57dfd",
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "0.1.40",
           "buildVersion": "146",
           "date": "2026-12-15",
           "localizedDescription": "Personalizza Home\n\n• La miniatura mostra la Home completa con il tema scelto. Tocca l’anteprima per ingrandirla. Gli importi e i movimenti sono di esempio, così puoi provare diverse disposizioni senza mostrare i tuoi dati.\n• Trascina una sezione per spostarla. La miniatura si aggiorna durante il riordino ed evidenzia la sezione che stai spostando.\n• Tocca l’occhio per mostrare o nascondere una voce. Saldo attuale e previsione di fine mese si spostano insieme, ma puoi scegliere separatamente quale dei due mostrare.\n• Tocca Salva per applicare le modifiche alla Home.\n\nMese finanziario\n\nIn Impostazioni → Gestione → Mese finanziario trovi una breve spiegazione in italiano e inglese. Se ricevi lo stipendio il 27, ad esempio, puoi raggruppare entrate e uscite dal 27 al 26 del mese successivo. Cambia il giorno di inizio per vedere le date del periodo prima di salvare.",
