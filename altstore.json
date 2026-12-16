@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.45",
+          "buildVersion": "154",
+          "date": "2026-12-16",
+          "localizedDescription": "• Apertura e chiusura più fluide per Nuovo movimento, Lampo, Preferiti e Nuova ricorrente.\n• I pannelli scorrono mentre il velo cambia intensità sul posto. Lampo e Preferiti aggiornano i dati dopo l’apertura.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.45-build154/Cash-0.1.45-build154.ipa",
+          "size": 52591536,
+          "sha256": "27f46a59c0ee70982df35d9c72e36ea55efeed1f8ada6f29f9872421a49b60bd",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.44",
           "buildVersion": "153",
           "date": "2026-12-16",
