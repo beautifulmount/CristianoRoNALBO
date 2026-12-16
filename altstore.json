@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.47",
+          "buildVersion": "156",
+          "date": "2026-12-16",
+          "localizedDescription": "• Apertura e chiusura da 600 ms. Trascina il titolo verso il basso per chiudere.\n• Lampo e Preferiti si aprono in formato compatto e si ampliano trascinando il titolo verso l’alto o scorrendo una lista lunga.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.47-build156/Cash-0.1.47-build156.ipa",
+          "size": 52593944,
+          "sha256": "98cc01cf4c44628ab7486efc8cad2ced4f40f2cab8b2737bde3a883b24de7e2b",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.46",
           "buildVersion": "155",
           "date": "2026-12-16",
