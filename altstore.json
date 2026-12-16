@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.46",
+          "buildVersion": "155",
+          "date": "2026-12-16",
+          "localizedDescription": "Apertura e chiusura leggermente più lente per Nuovo movimento, Lampo, Preferiti e Nuova ricorrente.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.46-build155/Cash-0.1.46-build155.ipa",
+          "size": 52591534,
+          "sha256": "0525fb333399d5afeb3f25a555928ac1adcc02f8a42eef1227d1b7c1cc836075",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.45",
           "buildVersion": "154",
           "date": "2026-12-16",
