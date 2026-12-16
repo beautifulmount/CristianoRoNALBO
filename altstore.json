@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.43",
+          "buildVersion": "152",
+          "date": "2026-12-16",
+          "localizedDescription": "• Il box Descrizione occupa tutta la larghezza e si aggancia al bordo superiore della tastiera.\n• Il velo si scurisce sul posto mentre sale la scheda Nuovo movimento.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.43-build152/Cash-0.1.43-build152.ipa",
+          "size": 52583558,
+          "sha256": "7d734f5a22f57db1239478cdcf9abf41ff2755abee1d6332d4a20d5f82337365",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.42",
           "buildVersion": "151",
           "date": "2026-12-16",
