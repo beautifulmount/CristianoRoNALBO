@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.42",
+          "buildVersion": "151",
+          "date": "2026-12-16",
+          "localizedDescription": "• La tastiera per importo e descrizione lascia ferma la scheda.\n• Data e Ricorrenza si aprono sotto la riga. L’inserimento propone cadenze mensile, bimestrale, semestrale e annuale.\n• Titolo Trasferimento centrato.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.42-build151/Cash-0.1.42-build151.ipa",
+          "size": 52582384,
+          "sha256": "63ace805ec2b284762f31ecb426219e76a4c71d67f9a228cc7e0d5d30a55efe2",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.41",
           "buildVersion": "150",
           "date": "2026-12-16",
