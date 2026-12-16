@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.48",
+          "buildVersion": "157",
+          "date": "2026-12-16",
+          "localizedDescription": "Chiusura continua dopo il trascinamento e tocco sul pulsante + più affidabile.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.48-build157/Cash-0.1.48-build157.ipa",
+          "size": 52595477,
+          "sha256": "6c3d7d5632e89c37f13336e67b2360f3d786a50ff0ae491ba6d99694cc78aafa",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.47",
           "buildVersion": "156",
           "date": "2026-12-16",
