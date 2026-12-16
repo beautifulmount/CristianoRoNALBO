@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.41",
+          "buildVersion": "150",
+          "date": "2026-12-16",
+          "localizedDescription": "Nuovo movimento\n\n• Modulo compatto con i campi raggruppati, icone riquadrate e salvataggio alla base.\n• I menu si aprono dalla riga e si richiudono dopo la scelta. La stella apre Salva come preferito.\n\nLiquid Glass e ricerca\n\n• Materiale Liquid Glass nativo sui comandi e sulla barra inferiore con iOS 26 o successivo.\n• Apertura e chiusura animate dei filtri in Trova movimento.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.41-build150/Cash-0.1.41-build150.ipa",
+          "size": 52581095,
+          "sha256": "63e5197cb718f8552f4244fc08625c0c7ac2c837fe32bf3561127644bb10b6c3",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.40",
           "buildVersion": "149",
           "date": "2026-12-15",
