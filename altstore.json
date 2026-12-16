@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.44",
+          "buildVersion": "153",
+          "date": "2026-12-16",
+          "localizedDescription": "• Nuovo movimento senza dissolvenza iniziale e descrizione confermabile dalla tastiera.\n• Calendario centrato, menu adattati ai testi e scheda del termine compatta.\n• Categoria iniziale Nessuna e rimozione dell’etichetta Importo.\n• Selettore Uscita/Entrata animato e modulo compatto anche in Nuova ricorrente.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.44-build153/Cash-0.1.44-build153.ipa",
+          "size": 52585937,
+          "sha256": "89689c31bb6660663a64afaf124e10b604f8713aee6e57e6e1af248ba349fee9",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.43",
           "buildVersion": "152",
           "date": "2026-12-16",
