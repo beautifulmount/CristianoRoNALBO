@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.49",
+          "buildVersion": "158",
+          "date": "2026-12-17",
+          "localizedDescription": "Il primo tocco sul + apre il menu anche durante gli ultimi istanti di chiusura della tendina.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.49-build158/Cash-0.1.49-build158.ipa",
+          "size": 52596887,
+          "sha256": "8874c76bf7f0f8da6a28ce2b023fdedf90d0cf759a33d085f4edaed59beedf96",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.48",
           "buildVersion": "157",
           "date": "2026-12-16",
