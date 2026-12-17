@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.60",
+          "buildVersion": "169",
+          "date": "2026-12-17",
+          "localizedDescription": "Aspetto e avvio\n\n• In Statistiche e Impostazioni il fondale Liquid Glass continua dal titolo fino al contenuto. I riquadri hanno una superficie coprente.\n• All’avvio, la scritta Cash compare con i colori del tema salvato. Durante il caricamento della palette, la prima schermata rimane senza scritta.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.60-build169/Cash-0.1.60-build169.ipa",
+          "size": 52617987,
+          "sha256": "4ecc5dffec6d14057b36abb4ca34d2c71722219f20553452c3736ca84bee176c",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.59",
           "buildVersion": "168",
           "date": "2026-12-17",
