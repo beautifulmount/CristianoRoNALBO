@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.52",
+          "buildVersion": "161",
+          "date": "2026-12-17",
+          "localizedDescription": "Salita delle tendine più uniforme quando si passa dal menu + a Nuovo movimento, Lampo o Preferiti.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.52-build161/Cash-0.1.52-build161.ipa",
+          "size": 52598289,
+          "sha256": "39d27284efb8832c5349018954bca190959cbf7360778a8f48018d986d4a9186",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.51",
           "buildVersion": "160",
           "date": "2026-12-17",
