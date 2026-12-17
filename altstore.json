@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.54",
+          "buildVersion": "163",
+          "date": "2026-12-17",
+          "localizedDescription": "Lo sfondo della Home mantiene la sua posizione durante il passaggio dal menu + a Nuovo movimento, Lampo e Preferiti.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.54-build163/Cash-0.1.54-build163.ipa",
+          "size": 52598605,
+          "sha256": "03d44aa77bd8711aebb1bb77278867e98a1628b7ceb27591e9ce59df2b624001",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.53",
           "buildVersion": "162",
           "date": "2026-12-17",
