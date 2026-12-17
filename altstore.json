@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.56",
+          "buildVersion": "165",
+          "date": "2026-12-17",
+          "localizedDescription": "Intestazione di Salva come preferito allineata a Nuovo movimento e tocco immediato sul modulo dopo la chiusura.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.56-build165/Cash-0.1.56-build165.ipa",
+          "size": 52600740,
+          "sha256": "620aa3774163501d71ef0dd543fbbb94d71f42064a1887299c1f2124bbd0896c",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.55",
           "buildVersion": "164",
           "date": "2026-12-17",
