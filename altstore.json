@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.59",
+          "buildVersion": "168",
+          "date": "2026-12-17",
+          "localizedDescription": "Liquid Glass\n\nIl tema chiaro e scuro riprende il fondale e le superfici traslucide della Home anche in Movimenti, Statistiche, Impostazioni, moduli e pannelli.\n\nMovimenti e conti\n\n• I movimenti dello stesso giorno sono riuniti in un riquadro con divisori sottili. Anche le ricorrenti sono raccolte in un riquadro unico.\n• Nella Home, il riquadro Conti è disponibile in tutti i temi. In scuro ha una superficie più chiara e un bordo più visibile.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.59-build168/Cash-0.1.59-build168.ipa",
+          "size": 52619636,
+          "sha256": "629774b8aad47915fef20d27e136dadb814a4c8caa78c5a4078d7ae07b7f280e",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.58",
           "buildVersion": "167",
           "date": "2026-12-17",
