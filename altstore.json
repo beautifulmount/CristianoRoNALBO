@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.50",
+          "buildVersion": "159",
+          "date": "2026-12-17",
+          "localizedDescription": "Il + risponde al primo tocco dopo la chiusura di Nuovo movimento, Lampo e Preferiti.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.50-build159/Cash-0.1.50-build159.ipa",
+          "size": 52596824,
+          "sha256": "190c46d735a293237acd3a2f408c7b733ef4e2b5c6d857653e2b63a8b6a75ece",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.49",
           "buildVersion": "158",
           "date": "2026-12-17",
