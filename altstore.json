@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.58",
+          "buildVersion": "167",
+          "date": "2026-12-17",
+          "localizedDescription": "Passaggio più fluido tra Entrata e Uscita in Nuovo movimento, con comparsa e scomparsa graduale della riga Carta di credito.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.58-build167/Cash-0.1.58-build167.ipa",
+          "size": 52602967,
+          "sha256": "7b2f75dcd04cebbb76a883160313a07923c932e0540adb2b9ce0d04c6b739a3e",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.57",
           "buildVersion": "166",
           "date": "2026-12-17",
