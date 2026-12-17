@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.62",
+          "buildVersion": "171",
+          "date": "2026-12-17",
+          "localizedDescription": "In Nuovo movimento, il tasto Salva usa il vetro trasparente del tema Liquid Glass. Rimossi i divisori di intestazione e salvataggio e bilanciata la spaziatura dell’importo.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.62-build171/Cash-0.1.62-build171.ipa",
+          "size": 52601605,
+          "sha256": "a004ecf78a3a96de04775af5340df82c42ad451f7a9850879228a8409f35ce0d",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.61",
           "buildVersion": "170",
           "date": "2026-12-17",
