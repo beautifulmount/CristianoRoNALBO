@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.57",
+          "buildVersion": "166",
+          "date": "2026-12-17",
+          "localizedDescription": "Il primo tocco risponde subito dopo la chiusura di Trasferimento.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.57-build166/Cash-0.1.57-build166.ipa",
+          "size": 52602500,
+          "sha256": "da01a8ce0aa4824a52270d91d74efa1cc547f5aa37c90082b8e5783b4707ee06",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.56",
           "buildVersion": "165",
           "date": "2026-12-17",
