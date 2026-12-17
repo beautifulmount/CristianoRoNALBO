@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.55",
+          "buildVersion": "164",
+          "date": "2026-12-17",
+          "localizedDescription": "Titoli centrati in Preferiti e Lampo, salvataggio dei preferiti allineato al modulo e schermata Trasferimento più compatta.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.55-build164/Cash-0.1.55-build164.ipa",
+          "size": 52599665,
+          "sha256": "5f07840d986102f878c2dcd4cbddd79128be483623ee54762ffbbf530ba47373",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.54",
           "buildVersion": "163",
           "date": "2026-12-17",
