@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.61",
+          "buildVersion": "170",
+          "date": "2026-12-17",
+          "localizedDescription": "Lampo chiede il conto se la notifica non permette di riconoscerlo. La scelta di memorizzare il conto compare solo per un abbinamento nuovo o modificato.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.61-build170/Cash-0.1.61-build170.ipa",
+          "size": 52601601,
+          "sha256": "ae7cecf2e385098de4fe0efcc8f0c99f8ca2e1bf4f94e926ede813dd0d3ddbc5",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.60",
           "buildVersion": "169",
           "date": "2026-12-17",
