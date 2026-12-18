@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.72",
+          "buildVersion": "181",
+          "date": "2026-12-18",
+          "localizedDescription": "Il pulsante + nella barra inferiore è leggermente più grande. Anche il simbolo è più visibile e il pulsante resta centrato.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.72-build181/Cash-0.1.72-build181.ipa",
+          "size": 59948809,
+          "sha256": "4e41355854dbca067e1671cce82476b79acdacb9cc5676e7e25216a7cf9987fc",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.71",
           "buildVersion": "180",
           "date": "2026-12-18",
