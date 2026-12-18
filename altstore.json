@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.63",
+          "buildVersion": "172",
+          "date": "2026-12-18",
+          "localizedDescription": "In Nuovo movimento, il primo blocco contiene Data, Conto, Descrizione, Categoria e Sottocategoria. Carta di credito e Ricorrente sono nel blocco subito sopra Salva movimento.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.63-build172/Cash-0.1.63-build172.ipa",
+          "size": 52602510,
+          "sha256": "36d567b9cc60783a760519d8934271523074b88afe578a2e696c06f42c704882",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.62",
           "buildVersion": "171",
           "date": "2026-12-17",
