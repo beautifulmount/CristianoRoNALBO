@@ -4,6 +4,34 @@
   "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/source-icon.png",
   "apps": [
     {
+      "name": "Cash Lume",
+      "bundleIdentifier": "it.matteo.cashlume",
+      "developerName": "beautifulmount",
+      "localizedDescription": "Cash Lume è una versione indipendente di Cash con il tema Lume, paesaggi alpini in modalità chiara e scura e widget dedicati. Si installa accanto a Cash e usa un archivio separato.",
+      "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/cash-lume-icon.png",
+      "versions": [
+        {
+          "version": "0.1.64",
+          "buildVersion": "173",
+          "date": "2026-12-18",
+          "localizedDescription": "Prima versione di Cash Lume. Nuova Home, riepilogo di entrate e uscite, icona e widget dedicati.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/cash-lume-v0.1.64-build173/Cash-Lume-0.1.64-build173.ipa",
+          "size": 64406722,
+          "sha256": "20029ec3ffb5f45f6f92ece6311fe3871443bed68fc8cb96881b07d8e028c0f5",
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Usa Face ID per mostrare i saldi e il riepilogo protetti di Cash.",
+          "NSLocalNetworkUsageDescription": "Cash si collega al tuo Mac abbinato per sincronizzare i movimenti sulla stessa rete locale."
+        }
+      }
+    },
+    {
       "name": "Cash",
       "bundleIdentifier": "it.matteo.risparmio",
       "developerName": "beautifulmount",
