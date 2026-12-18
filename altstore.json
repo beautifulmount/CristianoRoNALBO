@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.64",
+          "buildVersion": "173",
+          "date": "2026-12-18",
+          "localizedDescription": "Nuove icone\n\n**C origami** e **Toro origami** sono disponibili in **Impostazioni → Personalizza → Temi → Icona dell’app**. Per sceglierle, disattiva **Abbina icona al tema**. Le due icone mantengono gli stessi colori in chiaro e scuro.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.64-build173/Cash-0.1.64-build173.ipa",
+          "size": 59947510,
+          "sha256": "6f585fad8c7d6ab033d31488c273f45de39acfa79f25b4bf0e20d6ffbf97b293",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.63",
           "buildVersion": "172",
           "date": "2026-12-18",
