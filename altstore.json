@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.67",
+          "buildVersion": "176",
+          "date": "2026-12-18",
+          "localizedDescription": "Modifica movimento usa la grafica di Nuovo movimento. La barra si allarga in pressione e l’indicatore apre la scheda su cui lo rilasci.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.67-build176/Cash-0.1.67-build176.ipa",
+          "size": 59935137,
+          "sha256": "7b44a83c94b880de77d90ce3d3c441f9f97571aed3c59feccb65cb5556434750",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.66",
           "buildVersion": "175",
           "date": "2026-12-18",
