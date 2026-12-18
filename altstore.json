@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.65",
+          "buildVersion": "174",
+          "date": "2026-12-18",
+          "localizedDescription": "In Nuovo movimento, la X e la stella hanno uno sfondo sfocato senza contorno con il tema Liquid Glass.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.65-build174/Cash-0.1.65-build174.ipa",
+          "size": 59934225,
+          "sha256": "adf8fc999a711177f79e1f8be77aa7e14f5429bb246d1072b0bc2139c7f6bb83",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.64",
           "buildVersion": "173",
           "date": "2026-12-18",
