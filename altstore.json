@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.73",
+          "buildVersion": "182",
+          "date": "2026-12-18",
+          "localizedDescription": "Sotto Fine mese, il riquadro Carta di Credito mostra il totale dei movimenti C in addebito il 10 del mese successivo. Il conteggio cambia ciclo il primo giorno del mese.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.73-build182/Cash-0.1.73-build182.ipa",
+          "size": 59937152,
+          "sha256": "c57dc8921afe37212e2b312ed0139cb3b38d231a5ac007db698b44c664f8cbb4",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.72",
           "buildVersion": "181",
           "date": "2026-12-18",
