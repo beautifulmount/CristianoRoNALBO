@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.75",
+          "buildVersion": "184",
+          "date": "2026-12-18",
+          "localizedDescription": "Carta di Credito mostra il totale come uscita. Toccando la riga, si apre una tendina con i movimenti che compongono l’addebito. Anche Fine mese apre il dettaglio in una tendina. In Nuovo movimento, il passaggio da Uscita a Entrata mantiene l’altezza della tendina.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.75-build184/Cash-0.1.75-build184.ipa",
+          "size": 59940463,
+          "sha256": "4037afcdc886ac19336f5f63166817b56903c28efb6b8bcd1f940c6bae79bd7b",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.74",
           "buildVersion": "183",
           "date": "2026-12-18",
