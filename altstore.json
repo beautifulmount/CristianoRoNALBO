@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.74",
+          "buildVersion": "183",
+          "date": "2026-12-18",
+          "localizedDescription": "In Personalizza Home puoi mostrare o nascondere Carta di Credito indipendentemente da Fine mese. Le voci visibili restano nel riquadro del saldo.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.74-build183/Cash-0.1.74-build183.ipa",
+          "size": 59938296,
+          "sha256": "6311e3719ab37bb4833a4b03421c7e95e28ce9a57217e7350824f882322c9d4b",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.73",
           "buildVersion": "182",
           "date": "2026-12-18",
