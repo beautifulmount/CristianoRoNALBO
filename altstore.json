@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.68",
+          "buildVersion": "177",
+          "date": "2026-12-18",
+          "localizedDescription": "Indicatore più grande. Sulla barra puoi trascinare l’indicatore e aprire la scheda al rilascio. Lo swipe sulle pagine funziona partendo dal contenuto.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.68-build177/Cash-0.1.68-build177.ipa",
+          "size": 59935982,
+          "sha256": "5777fba663f204d30bd5993a4383e56e1cf49ba68a382c95e276c3c16a317850",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.67",
           "buildVersion": "176",
           "date": "2026-12-18",
