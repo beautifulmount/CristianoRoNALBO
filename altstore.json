@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.77",
+          "buildVersion": "186",
+          "date": "2026-12-19",
+          "localizedDescription": "La barra di navigazione inferiore è più sottile del 7% sia nella modalità normale sia durante lo scorrimento.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.77-build186/Cash-0.1.77-build186.ipa",
+          "size": 59940992,
+          "sha256": "01c474d4c23eecb22804fafd8b34d1fc876a9b4a6fe6fe02a9bfdb70a7375f59",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.76",
           "buildVersion": "185",
           "date": "2026-12-19",
