@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.66",
+          "buildVersion": "175",
+          "date": "2026-12-18",
+          "localizedDescription": "In Nuovo movimento, X e stella sono senza sfondo. Il campo Descrizione è centrato e scrivibile direttamente sotto l’importo. La tendina è più alta.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.66-build175/Cash-0.1.66-build175.ipa",
+          "size": 59933221,
+          "sha256": "3b0f59a5eb8625c095333111850ee157cbe854f2f93e693bd86f87fd19994f29",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.65",
           "buildVersion": "174",
           "date": "2026-12-18",
