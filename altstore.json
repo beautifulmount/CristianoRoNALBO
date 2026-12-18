@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.76",
+          "buildVersion": "185",
+          "date": "2026-12-19",
+          "localizedDescription": "Nuovo movimento mantiene la stessa altezza passando tra Entrata e Uscita. La riga Carta di credito appare e scompare con un’animazione. Corretto il problema del primo tocco nelle tendine Fine mese e Carta di Credito.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.76-build185/Cash-0.1.76-build185.ipa",
+          "size": 59941092,
+          "sha256": "f6f12d05640b4e1deac87dbafa9753aa7478dc4cef53c76fc543552a21e092a5",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.75",
           "buildVersion": "184",
           "date": "2026-12-18",
