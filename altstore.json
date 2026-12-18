@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.69",
+          "buildVersion": "178",
+          "date": "2026-12-18",
+          "localizedDescription": "Le quattro icone di navigazione sono più grandi e prive di etichetta visibile. Il tasto + conserva l’etichetta Nuovo.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.69-build178/Cash-0.1.69-build178.ipa",
+          "size": 59935802,
+          "sha256": "dc4db7a3f4ec563ad79ad9873c8637d67fa43190b1e601a5ad441c20fcee811f",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.68",
           "buildVersion": "177",
           "date": "2026-12-18",
