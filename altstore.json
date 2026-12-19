@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.81",
+          "buildVersion": "190",
+          "date": "2026-12-19",
+          "localizedDescription": "In Home, Fine mese si nasconde quando il saldo è invariato e non ci sono movimenti previsti. Carta di Credito compare solo con un totale negativo.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.81-build190/Cash-0.1.81-build190.ipa",
+          "size": 59937923,
+          "sha256": "7ec6ba48c2dbc6625f7c40f244e8bb3d745f988c343f2597eb1b89020235ef7f",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.80",
           "buildVersion": "189",
           "date": "2026-12-19",
