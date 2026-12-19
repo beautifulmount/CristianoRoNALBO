@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.78",
+          "buildVersion": "187",
+          "date": "2026-12-19",
+          "localizedDescription": "Le uscite ricorrenti contrassegnate con C entrano nel totale Carta di Credito del mese della scadenza, conservando la data del movimento. Modifica ricorrente usa la stessa tendina di Modifica movimento.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.78-build187/Cash-0.1.78-build187.ipa",
+          "size": 59937124,
+          "sha256": "8d23d9e09726f85bdc8260e3e71e09bd837404b1034846d45d7ff0d196a4dcaf",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.77",
           "buildVersion": "186",
           "date": "2026-12-19",
