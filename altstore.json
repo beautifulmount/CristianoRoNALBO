@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.79",
+          "buildVersion": "188",
+          "date": "2026-12-19",
+          "localizedDescription": "Il riepilogo Carta di Credito mostra le spese C in addebito nel prossimo mese di calendario, incluse le ricorrenti previste. Le scadenze già pagate nel mese corrente restano fuori dal riepilogo.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.79-build188/Cash-0.1.79-build188.ipa",
+          "size": 59937362,
+          "sha256": "938ac66e75944269763c60345f076bc62617ef55921f45c5e7d2896cac865d97",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.78",
           "buildVersion": "187",
           "date": "2026-12-19",
