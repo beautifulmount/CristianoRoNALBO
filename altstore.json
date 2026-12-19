@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.80",
+          "buildVersion": "189",
+          "date": "2026-12-19",
+          "localizedDescription": "Le scadenze future già salvate riprendono il flag C della loro ricorrente. Compaiono una sola volta nel riepilogo Carta di Credito, con la data e l’importo salvati.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.80-build189/Cash-0.1.80-build189.ipa",
+          "size": 59937898,
+          "sha256": "297604300a25b8816b16ebc09fcf40d47786abfd80408e1c098bf008598f32ac",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.79",
           "buildVersion": "188",
           "date": "2026-12-19",
