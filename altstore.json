@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.95",
+          "buildVersion": "204",
+          "date": "2026-12-21",
+          "localizedDescription": "Movimenti, Statistiche e Impostazioni scorrono fino al bordo superiore con la stessa sfocatura della Home dietro l’ora.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.95-build204/Cash-0.1.95-build204.ipa",
+          "size": 59954170,
+          "sha256": "3ee08b932e7bd21303e9c2fb5c495d92f5eb58734e784683b35defd90006ffac",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.94",
           "buildVersion": "203",
           "date": "2026-12-21",
