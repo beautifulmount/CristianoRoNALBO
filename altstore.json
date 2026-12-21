@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.91",
+          "buildVersion": "200",
+          "date": "2026-12-21",
+          "localizedDescription": "La barra resta compatta durante il trascinamento del cursore e si espande gradualmente dopo il cambio di scheda.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.91-build200/Cash-0.1.91-build200.ipa",
+          "size": 59948540,
+          "sha256": "78df359cafe41c7fbc80aa78215a971fee7c0288002512f53f7e5d97bb222d70",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.90",
           "buildVersion": "199",
           "date": "2026-12-21",
