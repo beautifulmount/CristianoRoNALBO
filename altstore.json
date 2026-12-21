@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.94",
+          "buildVersion": "203",
+          "date": "2026-12-21",
+          "localizedDescription": "La Home scorre fino al bordo superiore e sfuma all’altezza dell’ora. Modifica movimento si apre con una sola transizione e libera i tocchi all’inizio della chiusura.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.94-build203/Cash-0.1.94-build203.ipa",
+          "size": 59953834,
+          "sha256": "fb696d45a72d12a8c31e8b6c6d3ecb166682ec794d230f6e8571e2e08966d783",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.92",
           "buildVersion": "201",
           "date": "2026-12-21",
