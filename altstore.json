@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.88",
+          "buildVersion": "197",
+          "date": "2026-12-21",
+          "localizedDescription": "Animazione più leggera per il menu +. Trasferimento segue lo stile di Entrata e Uscita. Il calendario si apre intero sotto Data e i tre pulsanti di salvataggio usano il blu di Trova movimento. In arrivo include tutti i movimenti previsti entro quattro giorni.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.88-build197/Cash-0.1.88-build197.ipa",
+          "size": 59947457,
+          "sha256": "121ea77c64689d89ef9a0f9f5ab825b75ef4138eb92cb1eac1bdca001757d16a",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.87",
           "buildVersion": "196",
           "date": "2026-12-21",
