@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.87",
+          "buildVersion": "196",
+          "date": "2026-12-21",
+          "localizedDescription": "Su iPhone la barra di navigazione è più vicina all’indicatore Home.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.87-build196/Cash-0.1.87-build196.ipa",
+          "size": 59942755,
+          "sha256": "9b3b23a5591abdcfed1c749490ce2374288323590080cbfe237f0b2750f3a4a4",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.86",
           "buildVersion": "195",
           "date": "2026-12-21",
