@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.85",
+          "buildVersion": "194",
+          "date": "2026-12-21",
+          "localizedDescription": "La lente della barra cresce durante la pressione, sporge dai bordi e ingrandisce di più l’icona attraversata.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.85-build194/Cash-0.1.85-build194.ipa",
+          "size": 59942487,
+          "sha256": "6afc2a7391befcea3b8c51558f76675b5fe317b35afdaedbed3f2d35b7d2d340",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.84",
           "buildVersion": "193",
           "date": "2026-12-21",
