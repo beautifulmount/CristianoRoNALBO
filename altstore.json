@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.92",
+          "buildVersion": "201",
+          "date": "2026-12-21",
+          "localizedDescription": "La barra compatta inizia ad allargarsi appena premi il cursore. Il cursore continua a seguire il dito durante il cambio di dimensione.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.92-build201/Cash-0.1.92-build201.ipa",
+          "size": 59949134,
+          "sha256": "86eb2ea05077e8d21945f1af6f5c13a3f5c399e6079446b9de6e8ac3b5b629cb",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.91",
           "buildVersion": "200",
           "date": "2026-12-21",
