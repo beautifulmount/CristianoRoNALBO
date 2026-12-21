@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.86",
+          "buildVersion": "195",
+          "date": "2026-12-21",
+          "localizedDescription": "Trasferimento si apre con uno scorrimento laterale nella stessa tendina di Nuovo movimento, che si chiude al salvataggio. Il calendario mostra tutte le settimane. L’altezza della barra normale è ridotta del 7%.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.86-build195/Cash-0.1.86-build195.ipa",
+          "size": 59942456,
+          "sha256": "218f80feccbb85e3a8b327a53846791f553cfde395693d694d27074946d5d699",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.83",
           "buildVersion": "192",
           "date": "2026-12-21",
