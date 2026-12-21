@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.82",
+          "buildVersion": "191",
+          "date": "2026-12-21",
+          "localizedDescription": "Il cursore della barra segue la curva alle due estremità, con lo stesso margine sopra, sotto e sul lato esterno.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.82-build191/Cash-0.1.82-build191.ipa",
+          "size": 59939928,
+          "sha256": "39b64bd59ad076bad65e7c451b2b735eacdc18405c32ced77f6fa0ea527439d0",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.81",
           "buildVersion": "190",
           "date": "2026-12-19",
