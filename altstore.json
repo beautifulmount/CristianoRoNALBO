@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.89",
+          "buildVersion": "198",
+          "date": "2026-12-21",
+          "localizedDescription": "La tendina di modifica si chiude direttamente dopo l’eliminazione di un movimento. In arrivo mostra categoria e sottocategoria sotto la descrizione.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.89-build198/Cash-0.1.89-build198.ipa",
+          "size": 59947451,
+          "sha256": "713ec9917682d3c17b8d0545d4d596febf007525d7e0ca679ef5a26bc35a6c82",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.88",
           "buildVersion": "197",
           "date": "2026-12-21",
