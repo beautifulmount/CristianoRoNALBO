@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.107",
+          "buildVersion": "216",
+          "date": "2026-12-22",
+          "localizedDescription": "Metodi di Pagamento è la prima voce di Impostazioni → Transazioni e apre la pagina delle carte collegate.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.107-build216/Cash-0.1.107-build216.ipa",
+          "size": 59958880,
+          "sha256": "3b23321b0908013506332dd559ab1c2a70a0e4b15f680f1857269975a487cb3b",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.106",
           "buildVersion": "215",
           "date": "2026-12-22",
