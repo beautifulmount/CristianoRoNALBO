@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.106",
+          "buildVersion": "215",
+          "date": "2026-12-22",
+          "localizedDescription": "In Impostazioni → Transazioni, la sezione Carte collegate mostra le associazioni salvate e il relativo conto Cash.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.106-build215/Cash-0.1.106-build215.ipa",
+          "size": 59958427,
+          "sha256": "16fb5eb165de905785dbce87abaf8c2496ff55481f67648d588e949268f51d26",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.105",
           "buildVersion": "214",
           "date": "2026-12-22",
