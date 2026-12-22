@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.99",
+          "buildVersion": "208",
+          "date": "2026-12-22",
+          "localizedDescription": "Il contenuto sfuma sotto la barra di stato. Dietro l’ora, il Wi-Fi e la batteria resta visibile lo sfondo di Cash.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.99-build208/Cash-0.1.99-build208.ipa",
+          "size": 59953547,
+          "sha256": "9df6760a9483d60833472220608e31ae201e59a6ea14960b937624d38075367e",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.98",
           "buildVersion": "207",
           "date": "2026-12-22",
