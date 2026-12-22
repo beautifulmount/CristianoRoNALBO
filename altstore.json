@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.101",
+          "buildVersion": "210",
+          "date": "2026-12-22",
+          "localizedDescription": "Rimossa la sfocatura dietro la barra di stato, incluso l’effetto applicato da iOS al bordo superiore. Le quattro schede continuano a scorrere fino al bordo superiore.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.101-build210/Cash-0.1.101-build210.ipa",
+          "size": 59952923,
+          "sha256": "df791bbba16ffe76018a72bec32aed9d5a7a1df2c78a6e0cf86f1922802fa4b3",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.100",
           "buildVersion": "209",
           "date": "2026-12-22",
