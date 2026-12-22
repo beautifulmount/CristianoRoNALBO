@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.104",
+          "buildVersion": "213",
+          "date": "2026-12-22",
+          "localizedDescription": "La sfocatura dietro l’ora resta al 10% anche dopo il rientro dal background.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.104-build213/Cash-0.1.104-build213.ipa",
+          "size": 59956461,
+          "sha256": "153e9b7c637ff7a46e3b1b64f2c0a9ac930f2e5b95c6146746740903c08f9b7a",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.103",
           "buildVersion": "212",
           "date": "2026-12-22",
