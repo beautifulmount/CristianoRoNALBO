@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.108",
+          "buildVersion": "217",
+          "date": "2026-12-22",
+          "localizedDescription": "In Impostazioni → Transazioni, Metodi di Pagamento è la prima voce sotto la descrizione introduttiva.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.108-build217/Cash-0.1.108-build217.ipa",
+          "size": 59958798,
+          "sha256": "903f1701751e3850305683dac6c34e5339c7ba03100ddd2eafe0ff4e8acd7a69",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.107",
           "buildVersion": "216",
           "date": "2026-12-22",
