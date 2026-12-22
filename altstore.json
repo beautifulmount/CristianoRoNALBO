@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.98",
+          "buildVersion": "207",
+          "date": "2026-12-22",
+          "localizedDescription": "La fascia dietro l’ora, il Wi-Fi e la batteria lascia vedere di più il contenuto durante lo scorrimento.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.98-build207/Cash-0.1.98-build207.ipa",
+          "size": 59954814,
+          "sha256": "2176068e55ddc157a16d5c9e655ec0f744711fd2c2ee7881fbe4ed1d091c3ae9",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.97",
           "buildVersion": "206",
           "date": "2026-12-22",
