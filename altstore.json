@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.103",
+          "buildVersion": "212",
+          "date": "2026-12-22",
+          "localizedDescription": "La sfocatura nella fascia dietro l’ora durante lo scorrimento è impostata al 10%.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.103-build212/Cash-0.1.103-build212.ipa",
+          "size": 59955418,
+          "sha256": "aa96506bf7acd2e9b2ac9a6683d8cf7314e5a9980c3b86c3a5220f19b3c448b4",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.102",
           "buildVersion": "211",
           "date": "2026-12-22",
