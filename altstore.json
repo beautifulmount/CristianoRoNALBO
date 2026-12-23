@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.114",
+          "buildVersion": "223",
+          "date": "2026-12-23",
+          "localizedDescription": "Lampo riconosce le entrate PayPal quando importo e mittente sono su due righe diverse.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.114-build223/Cash-0.1.114-build223.ipa",
+          "size": 59957232,
+          "sha256": "468b34550389d1dd2a1481ad37988f4fa93f80e280c3191379a34e092c375409",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.113",
           "buildVersion": "222",
           "date": "2026-12-23",
