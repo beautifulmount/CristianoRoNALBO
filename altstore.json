@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.116",
+          "buildVersion": "225",
+          "date": "2026-12-23",
+          "localizedDescription": "Cash registra automaticamente le notifiche PayPal complete con conto riconosciuto e una sola categoria compatibile trovata tramite parola chiave.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.116-build225/Cash-0.1.116-build225.ipa",
+          "size": 59958679,
+          "sha256": "c154fdf46715d857f80c22fa0159d550a3ea7aa130cad18d2015306570650d60",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.115",
           "buildVersion": "224",
           "date": "2026-12-23",
