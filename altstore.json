@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.110",
+          "buildVersion": "219",
+          "date": "2026-12-23",
+          "localizedDescription": "In Lampo, i trasferimenti PayPal propongono le ultime due parole del messaggio e aprono Entrata o Uscita in base alla notifica.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.110-build219/Cash-0.1.110-build219.ipa",
+          "size": 59959413,
+          "sha256": "e5f669df066ec253ca354b5d4b6ee28676dc48a40c6f29d3b61d01c47d8b4d54",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.109",
           "buildVersion": "218",
           "date": "2026-12-23",
