@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.113",
+          "buildVersion": "222",
+          "date": "2026-12-23",
+          "localizedDescription": "Cash evita di ripetere «A» o «Da» quando le ultime due parole delle notifiche PayPal iniziano già con una di queste preposizioni.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.113-build222/Cash-0.1.113-build222.ipa",
+          "size": 59957269,
+          "sha256": "7bc89d2c30125fa9062a904385ee51dbf7ed7d210bf3eebcd6d56ea27ac2718f",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.112",
           "buildVersion": "221",
           "date": "2026-12-23",
