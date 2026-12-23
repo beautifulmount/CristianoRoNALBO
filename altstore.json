@@ -39,6 +39,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.109",
+          "buildVersion": "218",
+          "date": "2026-12-23",
+          "localizedDescription": "In Lampo, le notifiche PayPal mostrano PayPal quando manca il nome dell’esercente.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.109-build218/Cash-0.1.109-build218.ipa",
+          "size": 59958872,
+          "sha256": "eb620267fac33feb860c14f3666cc35f349bb4cd9b59bba304dffccbd1c8609b",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.108",
           "buildVersion": "217",
           "date": "2026-12-22",
