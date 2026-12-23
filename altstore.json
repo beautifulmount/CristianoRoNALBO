@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.115",
+          "buildVersion": "224",
+          "date": "2026-12-23",
+          "localizedDescription": "Nuove intestazioni per Parole chiave e Comando Rapido, carte collegate più leggibili e conto predefinito per le entrate PayPal.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.115-build224/Cash-0.1.115-build224.ipa",
+          "size": 59958625,
+          "sha256": "2755811744e8dad1601b826ff9a229fc065d14aab02f1032dc9b217a5a56cffc",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.114",
           "buildVersion": "223",
           "date": "2026-12-23",
