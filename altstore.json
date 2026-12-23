@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.112",
+          "buildVersion": "221",
+          "date": "2026-12-23",
+          "localizedDescription": "I trasferimenti PayPal mostrano «A» e «Da» con l’iniziale maiuscola sia in Lampo sia nella descrizione del movimento.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.112-build221/Cash-0.1.112-build221.ipa",
+          "size": 59959485,
+          "sha256": "4cffb7a064a789e686586878069a7dd38b6dd20357b00f14e85224f28a12c7eb",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.111",
           "buildVersion": "220",
           "date": "2026-12-23",
