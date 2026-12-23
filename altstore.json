@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.111",
+          "buildVersion": "220",
+          "date": "2026-12-23",
+          "localizedDescription": "In Lampo, le descrizioni dei trasferimenti PayPal iniziano con «a» per quelli inviati e «da» per quelli ricevuti.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.111-build220/Cash-0.1.111-build220.ipa",
+          "size": 59959656,
+          "sha256": "edb7e67c0d3e65c6543109e3ba1931285461fadbc6cc27f2337ef103a3e0120b",
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "0.1.110",
           "buildVersion": "219",
           "date": "2026-12-23",
