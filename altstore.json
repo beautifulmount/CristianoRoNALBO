@@ -1232,6 +1232,34 @@
       }
     },
     {
+      "name": "Cash Intelligence",
+      "bundleIdentifier": "it.matteo.cashintelligence",
+      "developerName": "beautifulmount",
+      "localizedDescription": "App sperimentale indipendente da Cash. Crea bozze a parole e fai domande ai tuoi movimenti. I calcoli avvengono sul dispositivo. Le funzioni del modello richiedono Apple Intelligence attiva e iOS 26 o successivo su un iPhone compatibile. Siri e Comandi Rapidi richiedono iOS 16, il widget Un tocco iOS 17. Installa anche l’estensione per usare i widget. L’archivio parte vuoto.",
+      "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/cash-intelligence.png",
+      "versions": [
+        {
+          "version": "0.2.4",
+          "buildVersion": "230",
+          "date": "2026-12-24",
+          "localizedDescription": "Prima versione indipendente. Prepara e correggi bozze in italiano o inglese. Aggiungi movimenti da Siri, Comandi Rapidi o dal widget Un tocco. Al prossimo accesso verifica in Lampo le voci incerte.",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/cash-intelligence-v0.2.4-build230/Cash-Intelligence-0.2.4-build230-AltStore.ipa",
+          "size": 60702815,
+          "sha256": "070d288ef369843addc5d61e4e9ada791dc2c6142641a0269976cc9075d45ac2",
+          "minOSVersion": "15.1"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Usa Face ID per mostrare i saldi e il riepilogo protetti di Cash.",
+          "NSLocalNetworkUsageDescription": "Cash si collega al tuo Mac abbinato per sincronizzare i movimenti sulla stessa rete locale."
+        }
+      }
+    },
+    {
       "name": "MoodWOD",
       "bundleIdentifier": "com.moodwod.personal",
       "developerName": "beautifulmount",
