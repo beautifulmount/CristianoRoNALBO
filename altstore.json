@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.119",
+          "buildVersion": "228",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.119-build228/Cash-0.1.119-build228.ipa",
+          "size": 59999699,
+          "sha256": "3da3f2f4f820570bf6ff60ca6204d34979bee12cf1c6172a9b9b970dff6fd630",
+          "date": "2026-12-25",
+          "minOSVersion": "15.1",
+          "localizedDescription": "Spazi più equilibrati nel widget Inserimenti e scritte nere nel tema Classico."
+        },
+        {
           "version": "0.1.118",
           "buildVersion": "227",
           "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.118-build227/Cash-0.1.118-build227.ipa",
@@ -1258,6 +1268,16 @@
       "localizedDescription": "App sperimentale indipendente da Cash. Crea bozze a parole e fai domande ai tuoi movimenti. I calcoli avvengono sul dispositivo. Le funzioni del modello richiedono Apple Intelligence attiva e iOS 26 o successivo su un iPhone compatibile. Siri e Comandi Rapidi richiedono iOS 16, il widget Un tocco iOS 17. Installa anche l’estensione per usare i widget. L’archivio parte vuoto.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/cash-intelligence.png",
       "versions": [
+        {
+          "version": "0.2.7",
+          "buildVersion": "233",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/cash-intelligence-v0.2.7-build233/Cash-Intelligence-0.2.7-build233-AltStore.ipa",
+          "size": 60730847,
+          "sha256": "68f510d2a946344596d871b3db48f11e0cd76e0bd778e685ce3c2ab74ced646b",
+          "date": "2026-12-25",
+          "minOSVersion": "15.1",
+          "localizedDescription": "Spazi più equilibrati nel widget Inserimenti e scritte nere nel tema Classico. Intestazioni e carte collegate allineate a Cash."
+        },
         {
           "version": "0.2.6",
           "buildVersion": "232",
