@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.118",
+          "buildVersion": "227",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.118-build227/Cash-0.1.118-build227.ipa",
+          "size": 59998343,
+          "sha256": "b27dd721e0f6bd11eac47eeccae22086cf63876b8be27c5e2ba4a2b2d4fde6fd",
+          "date": "2026-12-25",
+          "minOSVersion": "15.1",
+          "localizedDescription": "I widget Liquid Glass e Minimal usano le palette dei rispettivi temi Cash, sia in modalità chiara sia in modalità scura."
+        },
+        {
           "version": "0.1.117",
           "buildVersion": "226",
           "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.117-build226/Cash-0.1.117-build226.ipa",
@@ -1248,6 +1258,16 @@
       "localizedDescription": "App sperimentale indipendente da Cash. Crea bozze a parole e fai domande ai tuoi movimenti. I calcoli avvengono sul dispositivo. Le funzioni del modello richiedono Apple Intelligence attiva e iOS 26 o successivo su un iPhone compatibile. Siri e Comandi Rapidi richiedono iOS 16, il widget Un tocco iOS 17. Installa anche l’estensione per usare i widget. L’archivio parte vuoto.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/cash-intelligence.png",
       "versions": [
+        {
+          "version": "0.2.6",
+          "buildVersion": "232",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/cash-intelligence-v0.2.6-build232/Cash-Intelligence-0.2.6-build232-AltStore.ipa",
+          "size": 60729550,
+          "sha256": "734def3b0510926a165c20d49f42f44926daa8570ab670bb8e319d3481a5fc55",
+          "date": "2026-12-25",
+          "minOSVersion": "15.1",
+          "localizedDescription": "I widget Liquid Glass e Minimal usano le palette dei rispettivi temi Cash, sia in modalità chiara sia in modalità scura."
+        },
         {
           "version": "0.2.5",
           "buildVersion": "231",
