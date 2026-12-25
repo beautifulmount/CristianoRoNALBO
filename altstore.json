@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.117",
+          "buildVersion": "226",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.117-build226/Cash-0.1.117-build226.ipa",
+          "size": 59980516,
+          "sha256": "73cd16564f086505f40788c56f852e6c163df093339d5c5d141b67dbec9ade26",
+          "date": "2026-12-25",
+          "minOSVersion": "15.1",
+          "localizedDescription": "Scorrimento più fluido in Home e Movimenti; i widget possono usare il tema Classico o Liquid Glass."
+        },
+        {
           "version": "0.1.116",
           "buildVersion": "225",
           "date": "2026-12-23",
@@ -1238,6 +1248,16 @@
       "localizedDescription": "App sperimentale indipendente da Cash. Crea bozze a parole e fai domande ai tuoi movimenti. I calcoli avvengono sul dispositivo. Le funzioni del modello richiedono Apple Intelligence attiva e iOS 26 o successivo su un iPhone compatibile. Siri e Comandi Rapidi richiedono iOS 16, il widget Un tocco iOS 17. Installa anche l’estensione per usare i widget. L’archivio parte vuoto.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/cash-intelligence.png",
       "versions": [
+        {
+          "version": "0.2.5",
+          "buildVersion": "231",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/cash-intelligence-v0.2.5-build231/Cash-Intelligence-0.2.5-build231-AltStore.ipa",
+          "size": 60708961,
+          "sha256": "fb5754c1d6f70f622c1db9f78c313960848676f54d5871a66650ce03829b3711",
+          "date": "2026-12-25",
+          "minOSVersion": "15.1",
+          "localizedDescription": "Scorrimento più fluido in Home e Movimenti; i widget possono usare il tema Classico o Liquid Glass."
+        },
         {
           "version": "0.2.4",
           "buildVersion": "230",
