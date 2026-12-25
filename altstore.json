@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.120",
+          "buildVersion": "229",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.120-build229/Cash-0.1.120-build229.ipa",
+          "size": 59999707,
+          "sha256": "0675c1fd919eed99a1cfe8c51f39b3d23c8758b70732db2d96465810b1044ac5",
+          "date": "2026-12-25",
+          "minOSVersion": "15.1",
+          "localizedDescription": "Nel widget Inserimenti, il Classico scuro torna alle box scure con etichette bianche."
+        },
+        {
           "version": "0.1.119",
           "buildVersion": "228",
           "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.119-build228/Cash-0.1.119-build228.ipa",
@@ -1268,6 +1278,16 @@
       "localizedDescription": "App sperimentale indipendente da Cash. Crea bozze a parole e fai domande ai tuoi movimenti. I calcoli avvengono sul dispositivo. Le funzioni del modello richiedono Apple Intelligence attiva e iOS 26 o successivo su un iPhone compatibile. Siri e Comandi Rapidi richiedono iOS 16, il widget Un tocco iOS 17. Installa anche l’estensione per usare i widget. L’archivio parte vuoto.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/cash-intelligence.png",
       "versions": [
+        {
+          "version": "0.2.8",
+          "buildVersion": "234",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/cash-intelligence-v0.2.8-build234/Cash-Intelligence-0.2.8-build234-AltStore.ipa",
+          "size": 60730891,
+          "sha256": "780a2e3d603aab81275caa21e7edf2692d4e8d61c56fe2e9aa404783296cceff",
+          "date": "2026-12-25",
+          "minOSVersion": "15.1",
+          "localizedDescription": "Nel widget Inserimenti, il Classico scuro torna alle box scure con etichette bianche."
+        },
         {
           "version": "0.2.7",
           "buildVersion": "233",
