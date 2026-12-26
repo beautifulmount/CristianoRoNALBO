@@ -11,6 +11,16 @@
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/icon.png",
       "versions": [
         {
+          "version": "0.1.121",
+          "buildVersion": "230",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.121-build230/Cash-0.1.121-build230.ipa",
+          "size": 60001200,
+          "sha256": "7090d329a04e3534dee6d117853a7df48279c932d920969e7bde8b3f7495b0cd",
+          "date": "2026-12-26",
+          "minOSVersion": "15.1",
+          "localizedDescription": "Il titolo e il selettore restano allineati durante i cambi di sezione in Movimenti e Statistiche."
+        },
+        {
           "version": "0.1.120",
           "buildVersion": "229",
           "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/v0.1.120-build229/Cash-0.1.120-build229.ipa",
@@ -1278,6 +1288,16 @@
       "localizedDescription": "App sperimentale indipendente da Cash. Crea bozze a parole e fai domande ai tuoi movimenti. I calcoli avvengono sul dispositivo. Le funzioni del modello richiedono Apple Intelligence attiva e iOS 26 o successivo su un iPhone compatibile. Siri e Comandi Rapidi richiedono iOS 16, il widget Un tocco iOS 17. Installa anche l’estensione per usare i widget. L’archivio parte vuoto.",
       "iconURL": "https://raw.githubusercontent.com/beautifulmount/CristianoRoNALBO/main/cash-intelligence.png",
       "versions": [
+        {
+          "version": "0.2.9",
+          "buildVersion": "235",
+          "downloadURL": "https://github.com/beautifulmount/CristianoRoNALBO/releases/download/cash-intelligence-v0.2.9-build235/Cash-Intelligence-0.2.9-build235-AltStore.ipa",
+          "size": 60732592,
+          "sha256": "3979ddb87d19b67d3936f5370088f48204742792f19a06d48265d355dfa22925",
+          "date": "2026-12-26",
+          "minOSVersion": "15.1",
+          "localizedDescription": "Il titolo e il selettore restano allineati durante i cambi di sezione in Movimenti e Statistiche."
+        },
         {
           "version": "0.2.8",
           "buildVersion": "234",
